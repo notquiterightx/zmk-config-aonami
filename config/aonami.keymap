@@ -413,7 +413,7 @@
             bindings = <
                   &trans  &trans  &trans      &trans  &trans                  &trans  &trans  &trans      &trans  &trans
 &trans            &trans  &trans  &mt LGUI D  &trans  &trans                  &trans  &trans  &mt RGUI K  &trans  &trans  &kp LA(BACKSPACE)
-&kr_hold LCTRL 0  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &mt RCTRL SQT
+&kr_hold LCTRL 0  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &kp LA(LS(RCTRL))
                                   &trans      &trans  &trans                  &trans  &trans  &trans
             >;
 
