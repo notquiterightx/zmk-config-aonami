@@ -171,14 +171,21 @@
         };
 
         combo_num_gui {
-            bindings = <&num_gui 4 LEFT_GUI>;
+            bindings = <&num_gui_test 4 N5>;
             key-positions = <13 38>;
             layers = <0 4>;
         };
     };
 
     behaviors {
-        // Definimos nuestro encoder personalizado para scroll horizontal
+        num_gui_test: num_gui_test {
+            compatible = "zmk,behavior-hold-tap";
+            label = "NUM_GUI_TEST";
+            bindings = <&mo>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+        };
 
         scroll_horizontal: scroll_horizontal {
             compatible = "zmk,behavior-sensor-rotate";
