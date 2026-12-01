@@ -172,7 +172,7 @@
 
         combo_num_gui {
             bindings = <&num_gui 4 LEFT_GUI>;
-            key-positions = <13 37 38>;
+            key-positions = <13 38>;
             layers = <0>;
         };
     };
