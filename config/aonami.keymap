@@ -170,7 +170,7 @@
             layers = <1>;
         };
 
-        num_gui {
+        combo_num_gui {
             bindings = <&num_gui 4 LEFT_GUI>;
             key-positions = <13 37>;
             layers = <0>;
@@ -284,7 +284,7 @@
         num_gui: num_gui {
             compatible = "zmk,behavior-hold-tap";
             label = "NUM_GUI";
-            bindings = <&lm>, <&kp>;
+            bindings = <&lm_gui>, <&kp>;
 
             #binding-cells = <2>;
             tapping-term-ms = <200>;
@@ -423,6 +423,25 @@
                 <&mo MACRO_PLACEHOLDER>;
 
             label = "LM";
+        };
+
+				lm_gui: lm_gui {
+            compatible = "zmk,behavior-macro-two-param";
+            #binding-cells = <2>;
+            bindings =
+                <&macro_param_1to1>,
+                <&macro_press>,
+                <&mo MACRO_PLACEHOLDER &macro_param_2to1>,
+                <&macro_press>,
+                <&kp LGUI>,
+                <&macro_pause_for_release>,
+                <&macro_param_2to1>,
+                <&macro_release>,
+                <&kp LGUI>,
+                <&macro_release>,
+                <&mo MACRO_PLACEHOLDER>;
+
+            label = "LM_GUI";
         };
     };
 
