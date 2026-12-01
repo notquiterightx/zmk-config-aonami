@@ -431,13 +431,12 @@
             bindings =
                 <&macro_param_1to1>,
                 <&macro_press>,
-                <&mo MACRO_PLACEHOLDER &macro_param_1to1>,
+                <&mo MACRO_PLACEHOLDER>,
                 <&macro_press>,
                 <&kp LGUI>,
                 <&macro_pause_for_release>,
-                <&macro_param_1to1>,
                 <&macro_release>,
-                <&kp LGUI>,
+                <&kp LGUI &macro_param_1to1>,
                 <&macro_release>,
                 <&mo MACRO_PLACEHOLDER>;
 
