@@ -423,6 +423,7 @@
                 <&mo MACRO_PLACEHOLDER>;
 
             label = "LM";
+        };
     };
 
     keymap {
