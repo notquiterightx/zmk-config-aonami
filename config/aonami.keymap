@@ -171,7 +171,7 @@
         };
 
         combo_num_gui {
-            bindings = <&num_gui 4 LGUI>;
+            bindings = <&lm_gui 4>;
             key-positions = <13 38>;
             layers = <0 4>;
         };
