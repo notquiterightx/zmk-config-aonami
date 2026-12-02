@@ -175,6 +175,11 @@
             key-positions = <13 38>;
             layers = <0 4>;
         };
+
+        combo_num_alt {
+            bindings = <&lm 4 RALT>;
+            key-positions = <12 38>;
+        };
     };
 
     behaviors {
@@ -434,8 +439,7 @@
                 <&kp LGUI>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&kp LGUI>,
-                <&macro_param_1to1>,
+                <&kp LGUI &macro_param_1to1>,
                 <&macro_release>,
                 <&mo MACRO_PLACEHOLDER>;
 
